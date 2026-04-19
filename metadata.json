@@ -1,0 +1,6 @@
+{
+  "name": "keybox-manager",
+  "description": "AES-256-GCM 加密保险箱，跨平台密钥管理",
+  "tags": ["security", "encryption", "api-key", "password-manager"],
+  "version": "1.0.0"
+}

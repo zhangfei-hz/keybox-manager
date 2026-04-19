@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "python": ">=3.7",
+    "pip": ["cryptography"]
+  },
+  "env_vars": {
+    "KEYBOX_PASSWORD": {
+      "description": "主密码（可选，避免交互输入）",
+      "required": false
+    }
+  }
+}
